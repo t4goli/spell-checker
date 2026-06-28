@@ -1,0 +1,10 @@
+apple
+APPLE
+Banana
+BANANA
+CHerry
+CHERRY
+SuperHero
+SUPERHERO
+foo-Bar
+FOO-BAR

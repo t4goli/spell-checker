@@ -1,0 +1,3 @@
+super-hero
+foo-bar
+ba!ng

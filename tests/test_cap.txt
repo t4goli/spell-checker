@@ -1,0 +1,13 @@
+foo
+Foo
+FOO
+(bar)
+bar
+BAR
+baz
+BaZ
+bAz
+alphaBETA
+ALPHABETA
+AlphaBeta
+alphabeta
